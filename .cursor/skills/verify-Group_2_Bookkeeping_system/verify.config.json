@@ -1,0 +1,13 @@
+{
+  "app": "Group_2_Bookkeeping_system",
+  "tools": [
+    "php"
+  ],
+  "requiredFiles": [
+    "index.php"
+  ],
+  "prepare": [
+    "bash scripts/check-php.sh"
+  ],
+  "check": "bash scripts/check-php.sh"
+}
